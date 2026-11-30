@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+# Based on https://github.com/folke/tokyonight.nvim/blob/main/extras/tmux/tokyonight_night.tmux
+# Apache-2.0; see LICENSES/Apache-2.0.txt. Adapted locally.
 # TokyoNight colors for Tmux
 
 set -g mode-style "fg=#7aa2f7,bg=#3b4261"

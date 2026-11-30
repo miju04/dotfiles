@@ -1,3 +1,6 @@
+# Based on https://github.com/folke/tokyonight.nvim/blob/main/extras/fzf/tokyonight_night.sh
+# Apache-2.0; see LICENSES/Apache-2.0.txt.
+# Local change: attribution comment added; theme options otherwise unchanged.
 # fzf tokyonight theme
 export FZF_DEFAULT_OPTS="$FZF_DEFAULT_OPTS \
   --highlight-line \

@@ -1,4 +1,6 @@
 // -*- mode: jsonc -*-
+// Based on https://github.com/d00m1k/SimpleBlueColorWaybar; adapted locally.
+// Upstream has no license file; see THIRD_PARTY_NOTICES.md.
 {
   "layer": "top",
   "position": "top",

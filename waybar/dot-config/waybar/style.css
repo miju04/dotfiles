@@ -1,3 +1,6 @@
+/* Based on https://github.com/d00m1k/SimpleBlueColorWaybar; adapted locally.
+ * Upstream has no license file; see THIRD_PARTY_NOTICES.md.
+ */
 @define-color bg          rgba(22, 22, 30, .7);
 @define-color bg-solid    rgba(22, 22, 30, .9);
 @define-color hover       #292e42;
